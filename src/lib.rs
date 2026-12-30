@@ -24,7 +24,7 @@ mod tests {
         // 1.2.0: the same archive; the paged index when every client reads it,
         // and the archive's counters exported.
         // 1.3.0: a new archive; the console's shared fonts are the only fonts.
-        assert_eq!(env!("CARGO_PKG_VERSION"), "1.3.0");
+        assert_eq!(env!("CARGO_PKG_VERSION"), "1.3.1");
     }
 }
 

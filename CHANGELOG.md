@@ -1,5 +1,11 @@
 # Release notes
 
+## v1.3.1
+
+v1.3.1 (2026-12-29). Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. Everything listed for v1.3.0 still applies. Tested in Eden, not yet on a Switch.
+
+[Downloads](https://git.syntaxbyexample.com/intpa/imgui-smash/releases/tag/v1.3.1)
+
 ## v1.3.0
 
 **imgui-smash v1.3.0 · 2026-11-25** — An overlay host for players whose plugins draw ImGui windows.
@@ -15,7 +21,7 @@
 
 ### Install
 
-1. Fully close Smash. Open the [downloads for v1.3.0](https://git.syntaxbyexample.com/intpa/imgui-smash/releases/tag/v1.3.0).
+1. Fully close Smash. Open the [downloads for v1.3.1](https://git.syntaxbyexample.com/intpa/imgui-smash/releases/tag/v1.3.1).
 2. Copy `libimgui_smash.nro` to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libimgui_smash.nro`.
 3. Developers can link `libimgui_smash.a` on their computer. Keep `SHA256SUMS.txt`, `manifest.json` on your computer for download verification. Restart Smash.
 

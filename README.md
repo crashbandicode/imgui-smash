@@ -15,7 +15,9 @@ links statically. The former `deluxe`, `unicode-shared-font` and
 `sparse-codepoint-index` branches are now included in `main`.
 Dear ImGui **1.92.7 WIP (19263)** remains pinned.
 
-**[Download v1.3.0](https://git.syntaxbyexample.com/intpa/imgui-smash/releases/tag/v1.3.0)**
+**v1.3.1** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v1.3.0, described below. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/imgui-smash/releases/tag/v1.3.1)
+
+**[Download v1.3.1](https://git.syntaxbyexample.com/intpa/imgui-smash/releases/tag/v1.3.1)**
 — standalone NRO, static archive and SHA-256 manifest. 1.3.0 draws all text
 with the console's own shared fonts: the embedded font is gone, so characters
 beyond ASCII are no longer bigger than the ASCII beside them. Text is
@@ -134,7 +136,7 @@ The font and paged-index work below builds on the former
 
 ### Install
 
-1. Fully close Smash. Open the [downloads for v1.3.0](https://git.syntaxbyexample.com/intpa/imgui-smash/releases/tag/v1.3.0).
+1. Fully close Smash. Open the [downloads for v1.3.1](https://git.syntaxbyexample.com/intpa/imgui-smash/releases/tag/v1.3.1).
 2. Copy `libimgui_smash.nro` to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libimgui_smash.nro`.
 3. Developers can link `libimgui_smash.a` on their computer. Keep `SHA256SUMS.txt`, `manifest.json` on your computer for download verification. Restart Smash.
 
